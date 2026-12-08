@@ -1,184 +1,169 @@
  <div align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="65" alt="Waving hand" />
+
+  <h1>Hi, I'm Mohit Sharma 👋</h1>
+  <h3>Agentic AI Engineer | Applied AI | LLMs | RAG | Computer Vision</h3>
+  <p>Building intelligent, autonomous, and production-ready AI systems.</p>
+
+  <a href="https://github.com/Mohitsharma1214"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/mohitsharmas-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mohitxsharma09@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://mohitsharma.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </div>
 
-<h1 align="center">Hi, I'm Mohit Sharma 👋</h1>
+---
 
-<h3 align="center">Agentic AI Engineer | Applied AI | LLMs | RAG | Computer Vision</h3>
+## 👨‍💻 About Me
 
-<p align="center">   Building intelligent, autonomous, and production-ready AI systems.   <br/>   Transforming complex problems into scalable AI-powered solutions. </p>
+I'm an **Agentic AI Engineer** passionate about designing and building intelligent systems that solve real-world problems.
 
-<p align="center">   <a href="https://github.com/Mohitsharma1214"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>   <a href="https://www.linkedin.com/in/mohitsharmas-"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>   <a href="mailto:mohitxsharma09@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>   <a href="https://mohitsharma.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white"/></a> </p>
+My work spans agentic AI, large language models, retrieval-augmented generation, machine learning, and computer vision, with a strong focus on reliable and scalable production systems.
 
-<p align="center">   <img src="https://img.shields.io/badge/Agentic_AI-6E40C9?style=flat-square"/>   <img src="https://img.shields.io/badge/LLMs_%26_RAG-1F6FEB?style=flat-square"/>   <img src="https://img.shields.io/badge/Computer_Vision-238636?style=flat-square"/>   <img src="https://img.shields.io/badge/AI_Engineering-F0883E?style=flat-square"/>   <img src="https://img.shields.io/badge/MLOps-8250DF?style=flat-square"/> </p>
-
-👨‍💻 About Me
-
-I'm an Agentic AI Engineer passionate about building intelligent systems that solve real-world problems.
-
-My work spans AI agents, large language models, retrieval-augmented generation, machine learning, and computer vision — with a strong focus on engineering reliable, scalable, production-oriented applications.
-
-🤖 Agentic AI: Autonomous agents, tool calling, multi-step reasoning, orchestration and workflow automation.
-
-🧠 Generative AI: LLMs, RAG architectures, embeddings, semantic search, prompt engineering and model evaluation.
-
-👁️ Computer Vision: Object detection, instance segmentation, image analysis and edge AI.
-
-⚙️ AI Engineering: Python, FastAPI, inference optimization, API integrations and production deployment.
-
-🚀 MLOps: Docker, ONNX, TensorRT, model optimization and deployment pipelines.
-
-🎓 Education: M.Tech in Computer Science (RGPV, 2025–2027); B.Tech in AI & Data Science (CGPA: 7.6).
-
-🏆 Recognition: Copyright registration for Driver Drowsiness Detection System (SW-19841/2024).
+- 🤖 **Agentic AI:** AI agents, tool calling, multi-step reasoning, orchestration, and workflow automation.
+- 🧠 **Generative AI:** LLMs, RAG architectures, embeddings, semantic search, prompt engineering, and model evaluation.
+- 👁️ **Computer Vision:** Object detection, instance segmentation, image analysis, and edge AI.
+- ⚙️ **AI Engineering:** Python, FastAPI, API integrations, inference optimization, and deployment.
+- 🚀 **MLOps:** Docker, ONNX, TensorRT, model optimization, and deployment pipelines.
+- 🎓 **Education:** M.Tech in Computer Science (RGPV, 2025–2027); B.Tech in AI & Data Science (CGPA: 7.6).
+- 🏆 **Recognition:** Copyright registration for Driver Drowsiness Detection System (SW-19841/2024).
 
 📍 Bhopal, Madhya Pradesh, India
 
-🌐 Portfolio: https://mohitsharma.is-a.dev/
+🌐 **Portfolio:** [mohitsharma.is-a.dev](https://mohitsharma.is-a.dev/)
 
-🛠️ Technical Skills
+---
 
-Domain
+## 🛠️ Technical Skills
 
-Technologies
+| Category | Technologies |
+|:---|:---|
+| Programming Languages | Python, C++ |
+| Machine Learning | PyTorch, TensorFlow, Scikit-learn |
+| Agentic AI | AI Agents, Tool Calling, Agent Orchestration, Workflow Automation |
+| Generative AI | LLMs, RAG, Embeddings, Vector Search, Prompt Engineering |
+| Computer Vision | OpenCV, YOLO, Mask R-CNN, Object Detection, Segmentation |
+| Backend & APIs | FastAPI, Streamlit, REST APIs |
+| MLOps & Deployment | Docker, Git, CI/CD, ONNX, TensorRT |
+| Databases | MongoDB, Redis |
 
-Programming
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,opencv,fastapi,docker,git,github,mongodb,redis&perline=6" alt="Technology stack">
+</div>
 
-Python, C++
+---
 
-AI & Machine Learning
+## 🚀 Featured Projects
 
-PyTorch, TensorFlow, Scikit-learn
+### 🤖 Agentic AI & Intelligent Applications
 
-Agentic AI
+Developing LLM-powered applications and intelligent workflows involving retrieval, external tools, data processing, and autonomous task execution.
 
-AI Agents, Tool Calling, Agent Orchestration, Workflow Automation
+**Technologies:** Python · LLMs · RAG · AI Agents · FastAPI · API Integrations
 
-Generative AI
+### 😴 Driver Drowsiness Detection System
 
-LLMs, RAG, Embeddings, Vector Search, Prompt Engineering
+A real-time driver fatigue detection system designed for edge deployment on Raspberry Pi, combining computer vision with continuous alerting.
 
-Computer Vision
+**Technologies:** Python · PyTorch · OpenCV · CNN · Raspberry Pi · Edge AI
 
-OpenCV, YOLO, Mask R-CNN, Object Detection, Segmentation
+🏛️ **Copyright Registered:** SW-19841/2024
 
-Backend & APIs
+[View Source Code](https://github.com/Mohitsharma1214/Driver-Drowsiness-Detection-System)
 
-FastAPI, Streamlit, REST APIs
+### 🧴 AI Dermatology & Hair Analysis Platform
 
-MLOps & Deployment
+An AI-powered image analysis platform integrating deep learning models with a web application for dermatology and hair analysis.
 
-Docker, Git, CI/CD, ONNX, TensorRT
+**Technologies:** PyTorch · FastAPI · Streamlit · Computer Vision
 
-Databases & Infrastructure
+**Reported classification accuracy:** 95% on the evaluated dataset.
 
-MongoDB, Redis, GPU Inference Optimization
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,opencv,fastapi,docker,git,github,mongodb,redis&perline=6"/>
-</p>
-
-🚀 Featured Projects
-
-🤖 Agentic AI & Intelligent Applications
-
-Building LLM-powered applications and intelligent workflows involving retrieval, external tools, data processing, and autonomous task execution.
-
-Focus: LLMs · RAG · AI Agents · Python · FastAPI · API Integrations
-
-😴 Driver Drowsiness Detection System
-
-A real-time driver fatigue detection system designed for edge deployment on Raspberry Pi, combining computer vision and continuous alerting.
-
-Technologies: Python · PyTorch · OpenCV · CNN · Raspberry Pi · Edge AI
-
-🏛️ Copyright Registered — SW-19841/2024
-
-View Source Code
-
-🧴 AI Dermatology & Hair Analysis Platform
-
-An AI-powered image analysis platform integrating deep learning models with a web-based application for dermatology and hair analysis.
-
-Technologies: PyTorch · FastAPI · Streamlit · Computer Vision
-
-Reported classification accuracy: 95% on the evaluated dataset.
-
-🧵 Hair Strand Instance Segmentation
+### 🧵 Hair Strand Instance Segmentation
 
 A computer vision pipeline for strand-level hair segmentation using Mask R-CNN with a ResNet backbone, focusing on precise segmentation masks and efficient inference.
 
-Technologies: PyTorch · Mask R-CNN · ResNet · ONNX · TensorRT
+**Technologies:** PyTorch · Mask R-CNN · ResNet · ONNX · TensorRT
 
-Reported experimental metrics: 0.84 mAP · 0.78 IoU.
+**Reported experimental metrics:** 0.84 mAP · 0.78 IoU.
 
-🏸 Squash Player Detection & Tracking
+### 🏸 Squash Player Detection & Tracking
 
-A sports analytics project focused on multi-player detection, identity tracking, and maintaining object tracks through occlusions and player interactions.
+A sports analytics project focused on multi-player detection, identity tracking, and maintaining tracks through occlusions and player interactions.
 
-Technologies: YOLO · DeepSORT · Object Tracking · Computer Vision
+**Technologies:** YOLO · DeepSORT · Object Tracking · Computer Vision
 
-View Project Files
+[View Project Files](https://drive.google.com/drive/folders/1OnXBhIHmCQD9tugbaRfZTP93BRnuJZbB?usp=drive_link)
 
-🚗 Car Price Prediction
+### 🚗 Car Price Prediction
 
 A machine learning regression project using data preprocessing, feature engineering, and predictive modeling to estimate used-car prices.
 
-Technologies: Python · Scikit-learn · Regression · Feature Engineering
+**Technologies:** Python · Scikit-learn · Regression · Feature Engineering
 
-View Repository
+[View Repository](https://github.com/Mohitsharma1214/Car-Price-Prediction-Model)
 
-💼 Professional Experience
+---
 
-AskGalore — Agentic AI Engineer
-December 2026 – Present
+## 💼 Professional Experience
 
-Working on agentic AI engineering and intelligent application development.
+### AskGalore — Agentic AI Engineer
 
-Building AI-driven solutions and production-oriented workflows.
+**December 2026 – Present**
 
-Sodio Technologies — AI Developer
-June 2026 – [Confirm end date]
+- Working on agentic AI engineering and intelligent application development.
+- Building AI-driven solutions and production-oriented workflows.
 
-Developed AI-powered applications and recommendation pipelines.
+### Sodio Technologies — AI Developer
 
-Worked on LLM integrations and intelligent backend workflows.
+**June 2026 – [End Date to Confirm]**
 
-Hairscope — AI/ML Engineer
-July 2025 – June 2026
+- Developed AI-powered applications and recommendation pipelines.
+- Worked on LLM integrations and intelligent backend workflows.
 
-Developed computer vision and deep learning solutions.
+### Hairscope — AI/ML Engineer
 
-Worked on image segmentation, model evaluation, and inference optimization.
+**July 2025 – June 2026**
 
-Centilytics — Junior AI Engineer
-January 2025 – July 2025
+- Developed computer vision and deep learning solutions.
+- Worked on image segmentation, model evaluation, and inference optimization.
 
-Worked on AI/ML engineering and applied machine learning solutions.
+### Centilytics — Junior AI Engineer
 
-📊 GitHub Analytics
+**January 2025 – July 2025**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohitsharma1214&show_icons=true&theme=github_dark&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohitsharma1214&layout=compact&theme=github_dark&hide_border=true" height="165"/>
-</p>
+- Worked on AI/ML engineering and applied machine learning solutions.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mohitsharma1214&theme=github-dark-blue&hide_border=true" width="500"/>
-</p>
+---
 
-🏆 GitHub Achievements
+## 📊 GitHub Analytics
 
-<p align="center">   <img src="https://github-profile-trophy.vercel.app/?username=mohitsharma1214&theme=onedark&no-frame=true&margin-w=8&row=1"/> </p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohitsharma1214&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohitsharma1214&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
+</div>
 
-💬 Developer Philosophy
+<div align="center">
+  <img width="500" src="https://streak-stats.demolab.com/?user=mohitsharma1214&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+</div>
 
-<p align="center">   <i>"Great AI engineering isn't just about building intelligent models. It's about making intelligence useful, reliable, and accessible."</i> </p>
+---
 
-<p align="center">
+## 🏆 GitHub Achievements
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mohitsharma1214&theme=onedark&no-frame=true&margin-w=8&row=1" alt="GitHub trophies">
+</div>
+
+---
+
+## 💬 Developer Philosophy
+
+<div align="center">
+  <i>"Great AI engineering isn't just about building intelligent models. It's about making intelligence useful, reliable, and accessible."</i>
+  <br><br>
   <strong>Building. Learning. Experimenting. Shipping.</strong>
-  <br/><br/>
+  <br><br>
   Open to interesting collaborations and meaningful engineering challenges.
-  <br/><br/>
-  <sub>Crafted with ♥ by Mohit Sharma · Bhopal, India</sub>
-</p>
+  <br><br>
+  <sub>Crafted with ❤️ by Mohit Sharma · Bhopal, India</sub>
+</div>
