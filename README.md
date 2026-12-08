@@ -135,15 +135,16 @@ A machine learning regression project using data preprocessing, feature engineer
 
 ---
 
+---
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohitsharma1214&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohitsharma1214&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
+  <img height="165" src="https://gitbanners.com/Mohitsharma1214/stats.svg?theme=github-dark&border=0" alt="GitHub statistics">
+  <img height="165" src="https://gitbanners.com/Mohitsharma1214/languages.svg?theme=github-dark&border=0" alt="Top languages">
 </div>
 
 <div align="center">
-  <img width="500" src="https://streak-stats.demolab.com/?user=mohitsharma1214&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+  <img width="500" src="https://streak-stats.demolab.com/?user=Mohitsharma1214&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
 </div>
 
 ---
@@ -151,10 +152,8 @@ A machine learning regression project using data preprocessing, feature engineer
 ## 🏆 GitHub Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mohitsharma1214&theme=onedark&no-frame=true&margin-w=8&row=1" alt="GitHub trophies">
+  <img src="https://gitbanners.com/Mohitsharma1214/card.svg?theme=github-dark&border=0" alt="GitHub profile achievements">
 </div>
-
----
 
 ## 💬 Developer Philosophy
 
